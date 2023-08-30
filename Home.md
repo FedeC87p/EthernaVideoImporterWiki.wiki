@@ -20,8 +20,37 @@ cd etherna-video-importer-v0.3.4-linuxselfcontained
 ## FFMpeg  
   
 The application requires FFMpeg. With the following step, we will check its presence on your PC.  
-  
-In case it is not found, we will proceed with the installation.  
-## Import Youtube Single Video
 
-## Import Youtube Channel
+```BASH   
+ffmpeg
+```  
+In case it is not found:  **Command 'ffmpeg' not found**   
+![ffmpeg_notfound](https://github.com/Etherna/etherna-video-importer/assets/58514549/ec5cff65-32ea-40cc-b3c1-51ac40e2cd4b)  
+We will proceed with the installation.  
+  
+![ffmpeg_installAPT](https://github.com/Etherna/etherna-video-importer/assets/58514549/8083c44d-99b9-48ad-89db-3625ecb3722d)  
+Now that FFMpeg has been installed, we can proceed with the video importation.  
+  
+## Import Youtube Single Video  
+  
+In our example, we will download the video 'Ethereum in 30 minutes by Vitalik Buterin | Devcon Bogotá'. To do this, we will connect to YouTube in order to obtain the video's URL.  
+  
+![YoutubeUrl](https://github.com/Etherna/etherna-video-importer/assets/58514549/9d947adc-f047-41aa-a70f-410b0d1f079c)  
+  
+And here is our URL copied directly from the browser: **https://www.youtube.com/watch?v=UihMqcj-cqc&t=3s**  
+
+To start the import, execute the following command:
+  
+```BASH   
+./evi youtube-video https://www.youtube.com/watch?v=UihMqcj-cqc
+```  
+![YoutubeSingleVideo](https://github.com/Etherna/etherna-video-importer/assets/58514549/2f812d23-600f-4d29-acb9-c08690ae64e9)  
+  
+Your browser will open to allow you to log in to Etherna. The user with which you log in will be used for the import. (If you already have a logged-in user on the site, the browser won't open, and no action will be required.)  
+  
+![Login](https://github.com/Etherna/etherna-video-importer/assets/58514549/d6635005-3f0a-4716-a299-7d31ec750460)  
+  
+Enter your login credentials. At this point, the import process will begin, and you can monitor the progress by returning to the console application.  
+  
+![Logged](https://github.com/Etherna/etherna-video-importer/assets/58514549/525aef1b-164b-4eb9-81a7-ab10e018b57e)
+
