@@ -14,10 +14,14 @@ If you're using Windows or Mac, make sure you adapt the commands according to yo
 wget https://github.com/Etherna/etherna-video-importer/releases/download/v0.3.4/etherna-video-importer-v0.3.4-linuxselfcontained.tar.gz  
 tar xzvf etherna-video-importer-v0.3.4-linuxselfcontained.tar.gz  
 cd etherna-video-importer-v0.3.4-linuxselfcontained
-```
+```  
+![DownloadTar](https://github.com/Etherna/etherna-video-importer/assets/58514549/683a63de-c82d-4bdc-a3d4-688ff01b6b56)
 
-## FFMpeg
-
+## FFMpeg  
+  
+The application requires FFMpeg. With the following step, we will check its presence on your PC.  
+  
+In case it is not found, we will proceed with the installation.  
 ## Import Youtube Single Video
 
 ## Import Youtube Channel
