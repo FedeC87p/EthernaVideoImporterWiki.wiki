@@ -59,7 +59,6 @@ Enter your login credentials. At this point, the import process will begin, and 
   
 You can check the progress directly from the console  
   
-![DownlEthImporter](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/edee939a-5396-4f06-ad3f-0d38f9bc25cf)
-
+![Download_StepStatus](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/05b735a1-8d78-4a80-88e6-eb27be5164f2)
 
 
