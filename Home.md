@@ -52,5 +52,11 @@ Your browser will open to allow you to log in to Etherna. The user with which yo
   
 Enter your login credentials. At this point, the import process will begin, and you can monitor the progress by returning to the console application.  
   
-![Logged](https://github.com/Etherna/etherna-video-importer/assets/58514549/525aef1b-164b-4eb9-81a7-ab10e018b57e)
+![Logged](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/18ce18f0-becd-412e-a603-000a5eebbc35)  
+  
+You can check the progress directly from the console  
+  
+![DownlEthImporter](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/edee939a-5396-4f06-ad3f-0d38f9bc25cf)
+
+
 
