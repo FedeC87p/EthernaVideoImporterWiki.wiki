@@ -29,7 +29,7 @@ In case it is not found:  **Command 'ffmpeg' not found**
 We will proceed with the installation.  
 
 ```BASH   
-sudo apt-get install ffmpeg
+sudo apt install ffmpeg
 ```  
   
 ![ffmpeg_installAPT](https://github.com/Etherna/etherna-video-importer/assets/58514549/8083c44d-99b9-48ad-89db-3625ecb3722d)  
