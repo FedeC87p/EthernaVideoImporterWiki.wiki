@@ -27,6 +27,10 @@ ffmpeg
 In case it is not found:  **Command 'ffmpeg' not found**   
 ![ffmpeg_notfound](https://github.com/Etherna/etherna-video-importer/assets/58514549/ec5cff65-32ea-40cc-b3c1-51ac40e2cd4b)  
 We will proceed with the installation.  
+
+```BASH   
+sudo apt-get install ffmpeg
+```  
   
 ![ffmpeg_installAPT](https://github.com/Etherna/etherna-video-importer/assets/58514549/8083c44d-99b9-48ad-89db-3625ecb3722d)  
 Now that FFMpeg has been installed, we can proceed with the video importation.  
