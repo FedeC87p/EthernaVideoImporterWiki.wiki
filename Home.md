@@ -33,8 +33,7 @@ sudo apt install ffmpeg
 ```  
   
 ![ffmpeg_installAPT](https://github.com/Etherna/etherna-video-importer/assets/58514549/8083c44d-99b9-48ad-89db-3625ecb3722d)  
-Now that FFMpeg has been installed, we can proceed with the video importation.  
-  
+Now that FFMpeg has been installed, we can proceed with importing the video.  
 ## Import Youtube Single Video  
   
 In our example, we will download the video 'Ethereum in 30 minutes by Vitalik Buterin | Devcon Bogotá'. To do this, we will connect to YouTube in order to obtain the video's URL.  
