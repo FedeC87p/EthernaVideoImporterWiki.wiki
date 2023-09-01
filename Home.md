@@ -47,18 +47,16 @@ To start the import, execute the following command:
 ```BASH   
 ./evi youtube-video https://www.youtube.com/watch?v=UihMqcj-cqc
 ```  
-![YoutubeSingleVideo](https://github.com/Etherna/etherna-video-importer/assets/58514549/2f812d23-600f-4d29-acb9-c08690ae64e9)  
-  
+![PreLogin](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/fa281dbf-e80f-4670-8823-08766a50debd)
+
 Your browser will open to allow you to log in to Etherna. The user with which you log in will be used for the import. (If you already have a logged-in user on the site, the browser won't open, and no action will be required.)  
   
 ![Login](https://github.com/Etherna/etherna-video-importer/assets/58514549/d6635005-3f0a-4716-a299-7d31ec750460)  
   
 Enter your login credentials. At this point, the import process will begin, and you can monitor the progress by returning to the console application.  
   
-![Logged](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/18ce18f0-becd-412e-a603-000a5eebbc35)  
-  
+![Logged](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/3808f272-55cd-4bca-b362-e20c4faef76c)
+
 You can check the progress directly from the console  
-  
-![Download_StepStatus](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/05b735a1-8d78-4a80-88e6-eb27be5164f2)
-
-
+   
+![DownlEthImporter](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/37cb3137-3ea3-49fc-9e65-9443844d16b2)
