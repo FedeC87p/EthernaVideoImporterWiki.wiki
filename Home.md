@@ -116,4 +116,8 @@ With this example we will import 3 videos.
 1. The first video specifies the VideoFilePath path as an absolute URL present on your computer, while the image for the ThumbnailFilePath is taken via a remote url.  
 2. The second video uses a relative path, meaning that the "Composability and Gamification.mp4" file must be located in the usual folder where the import json was selected (/home/fedec87p/Etherna/Demo_Importer_Json/Demo_Importer_Json). While the ThumbnailFilePath field has been left blank, so no image will be loaded.  
 3. In the third video, a remote m3u8 URL was specified while the image was specified as relative, so the thumb.jpg file should be located  at (/home/fedec87p/Etherna/Demo_Importer_Json/Demo_Importer_Json)
+
+The console will show us the progress of the import  
   
+  ![JsonImporter_3Ok](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/59edad8a-3f35-47a8-a611-caef6841eb58)
+
