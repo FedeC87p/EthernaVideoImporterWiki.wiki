@@ -75,3 +75,6 @@ In our example the channel to download is https://www.youtube.com/@EthereumFound
 All the videos within the channel will be imported, and you will be able to see the download list directly from the console  
   
 ![Channels](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/7f93756a-4c58-48e0-a2a0-eac339e3d2dd)
+
+## Bulk Import from Json  
+  
