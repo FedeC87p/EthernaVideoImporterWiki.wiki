@@ -78,3 +78,42 @@ All the videos within the channel will be imported, and you will be able to see 
 
 ## Bulk Import from Json  
   
+Through JSON data upload, it is possible to import video sources from either local files on your computer or URLs of .m3u8 sources. Additionally, you can specify an image to be used as a thumbnail, which can be uploaded locally or fetched from a URL. It's important to note that the Thumbnail field is optional and can be left empty. The other mandatory fields include Id, Title, and Description. The Id field will be used as a key to check if the data is already present in our index. If the video is found, it will be modified; if not found, it will be added as a new resource.  
+We will now provide sample jsons showing how to correctly fill in the required fields, and how it is possible to use both local and remote resources
+
+```Json
+[
+    {
+        "Id": "ID_00001",
+        "Title": "Ethereum in 30 minutes by Vitalik Buterin",
+        "Description": "Visit the https://archive.devcon.org/ to gain access to the entire library of Devcon talks with the ease of filtering, playlists, personalized suggestions, decentralized access on Swarm, IPFS and more.",
+        "VideoFilePath": "/home/fedec87p/Etherna/Demo_Importer_Json/Ethereum in 30 minutes by Vitalik Buterin.mp4",
+        "ThumbnailFilePath": "https://fastly.picsum.photos/id/1/5000/3333.jpg?hmac=Asv2DU3rA_5D1xSe22xZK47WEAN0wjWeFOhzd13ujW4"
+    },
+    {
+        "Id": "ID_00002",
+        "Title": "Composability and Gamification",
+        "Description": "Web3 tech provides features that have been practically unexplored by game designers. Games use DeFi mechanics, or self-custody and P2P marketplace mechanics, but few have used composability to create new game experiences for incentivization.",
+        "VideoFilePath": "Composability and Gamification.mp4",
+        "ThumbnailFilePath": ""
+    },
+    {
+        "Id": "ID_00003",
+        "Title": "Sample Stream m3u8",
+        "Description": "This is a sample for download a stream m3u8 with URL",
+        "VideoFilePath": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "ThumbnailFilePath": "thumb.jpg"
+    }
+]
+```  
+  
+In order to launch the import it will be necessary to specify the path where the configuration json is present. In my example the file is located in the folder /home/fedec87p/Etherna/Demo_Importer_Json/ and its name is VideoList.json So I'll run the command:
+```Bash
+./evi json /home/fedec87p/Etherna/Demo_Importer_Json/VideoList.json
+```
+  
+With this example we will import 3 videos.   
+1. The first video specifies the VideoFilePath path as an absolute URL present on your computer, while the image for the ThumbnailFilePath is taken via a remote url.  
+2. The second video uses a relative path, meaning that the "Composability and Gamification.mp4" file must be located in the usual folder where the import json was selected (/home/fedec87p/Etherna/Demo_Importer_Json/Demo_Importer_Json). While the ThumbnailFilePath field has been left blank, so no image will be loaded.  
+3. In the third video, a remote m3u8 URL was specified while the image was specified as relative, so the thumb.jpg file should be located  at (/home/fedec87p/Etherna/Demo_Importer_Json/Demo_Importer_Json)
+  
