@@ -60,3 +60,18 @@ Enter your login credentials. At this point, the import process will begin, and 
 You can check the progress directly from the console  
    
 ![DownlEthImporter](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/37cb3137-3ea3-49fc-9e65-9443844d16b2)
+  
+## Import Youtube Channel  
+To import all the videos of a youtube channel retrieve the url of the channel  
+
+![YouCHannelLink](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/bcffc342-e659-4351-af41-d84535ccb212)
+
+In our example the channel to download is https://www.youtube.com/@EthereumFoundation so we will launch the importer like this
+
+```BASH   
+./evi youtube-channel https://www.youtube.com/@EthereumFoundation
+```  
+  
+All the videos within the channel will be imported, and you will be able to see the download list directly from the console  
+  
+![Channels](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/7f93756a-4c58-48e0-a2a0-eac339e3d2dd)
