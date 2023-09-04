@@ -78,7 +78,7 @@ All the videos within the channel will be imported, and you will be able to see 
 
 ## Bulk Import from Json  
   
-Through JSON data upload, it is possible to import video sources from either local files on your computer or URLs of .m3u8 sources. Additionally, you can specify an image to be used as a thumbnail, which can be uploaded locally or fetched from a URL. It's important to note that the Thumbnail field is optional and can be left empty. The other mandatory fields include Id, Title, and Description. The Id field will be used as a key to check if the data is already present in our index. If the video is found, it will be modified; if not found, it will be added as a new resource.  
+Through JSON data upload, it is possible to import video sources from either local files on your computer or URLs of .m3u8 sources. Additionally, you can specify an image to be used as a thumbnail, which can be uploaded locally or fetched from a URL. It's important to note that the Thumbnail field is optional and can be left empty. The other mandatory fields include Id, Title, and Description. The Id field will be used as a key to check if the data is already present in our index. If it already exists the old data will be modified, otherwise a new one will be added to the index as new  
 We will now provide sample jsons showing how to correctly fill in the required fields, and how it is possible to use both local and remote resources
 
 ```Json
