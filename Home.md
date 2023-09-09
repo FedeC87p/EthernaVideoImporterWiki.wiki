@@ -10,8 +10,10 @@ Download the Etherna Video Importer from [releases page](https://github.com/Ethe
   
 The application requires FFMpeg. If you have an FFMpeg installation present on your system that will be used. Otherwise you can copy FFPMeg inside the "XXXXXXXXXXX" folder to use it during the import  
   
-## 
-
+## Import Flags  
+  
+TODO
+  
 ## Import Youtube Single Video  
   
 In our example, we will download the video 'Ethereum in 30 minutes by Vitalik Buterin | Devcon Bogotá'. To do this, we will connect to YouTube in order to obtain the video's URL.  
