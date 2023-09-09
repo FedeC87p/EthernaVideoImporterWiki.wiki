@@ -1,39 +1,17 @@
 # Introduction: Etherna Video Importer
   
-The Etherna Video Importer is a command-line application designed to empower users across Linux, Windows, and macOS platforms to effortlessly download YouTube Video, YouTube Channels or Locally Stored video files. With its seamless integration, users can then effortlessly upload these videos to the Etherna platform.  
+The Etherna Video Importer is a command-line application designed to empower users across Linux, Windows, and macOS platforms to effortlessly import videos from Youtube or other custom sources with its seamless integration, users can then effortlessly upload these videos to the Etherna platform.  
   
 ## Download   
   
-1. Download the "Triage API" service from [releases page](https://github.com/Etherna/etherna-video-importer/releases/) on GitHub. Make sure you download the latest version, but always check if there are any new released versions.
-2. The guide below is based on a Unix operating system, but the same steps can be followed on Windows and Mac.
-3. After downloading the package, the file to get is etherna-video-importer-v0.3.4-linuxselfcontained.tar.gz. This package has been chosen as "selfcontained", so you won't need to install the .NET runtime on the machine where the service will run. 
-  
-If you're using Windows or Mac, make sure you adapt the commands according to your operating system. You can use a file extraction tool such as 7-Zip or your system's built-in compression software to extract the contents of the etherna-video-importer-v0.3.4-linuxselfcontained.tar.gz   archive.
-
-```BASH   
-wget https://github.com/Etherna/etherna-video-importer/releases/download/v0.3.4/etherna-video-importer-v0.3.4-linuxselfcontained.tar.gz  
-tar xzvf etherna-video-importer-v0.3.4-linuxselfcontained.tar.gz  
-cd etherna-video-importer-v0.3.4-linuxselfcontained
-```  
-![DownloadTar](https://github.com/Etherna/etherna-video-importer/assets/58514549/683a63de-c82d-4bdc-a3d4-688ff01b6b56)
+Download the Etherna Video Importer from [releases page](https://github.com/Etherna/etherna-video-importer/releases/) on GitHub. 
 
 ## FFMpeg  
   
-The application requires FFMpeg. With the following step, we will check its presence on your PC.  
-
-```BASH   
-ffmpeg
-```  
-In case it is not found:  **Command 'ffmpeg' not found**   
-![ffmpeg_notfound](https://github.com/Etherna/etherna-video-importer/assets/58514549/ec5cff65-32ea-40cc-b3c1-51ac40e2cd4b)  
-We will proceed with the installation.  
-
-```BASH   
-sudo apt install ffmpeg
-```  
+The application requires FFMpeg. If you have an FFMpeg installation present on your system that will be used. Otherwise you can copy FFPMeg inside the "XXXXXXXXXXX" folder to use it during the import  
   
-![ffmpeg_installAPT](https://github.com/Etherna/etherna-video-importer/assets/58514549/8083c44d-99b9-48ad-89db-3625ecb3722d)  
-Now that FFMpeg has been installed, we can proceed with importing the video.  
+## 
+
 ## Import Youtube Single Video  
   
 In our example, we will download the video 'Ethereum in 30 minutes by Vitalik Buterin | Devcon Bogotá'. To do this, we will connect to YouTube in order to obtain the video's URL.  
@@ -49,7 +27,7 @@ To start the import, execute the following command:
 ```  
 ![PreLogin](https://github.com/FedeC87p/EthernaVideoImporterWiki/assets/58514549/fa281dbf-e80f-4670-8823-08766a50debd)
 
-Your browser will open to allow you to log in to Etherna. The user with which you log in will be used for the import. (If you already have a logged-in user on the site, the browser won't open, and no action will be required.)  
+Your browser will open to allow you to log in to Etherna. The user with which you log in will be used for the import. (In our example an ApiKey has not been specified so authentication will be done via browser)  
   
 ![Login](https://github.com/Etherna/etherna-video-importer/assets/58514549/d6635005-3f0a-4716-a299-7d31ec750460)  
   
@@ -78,7 +56,7 @@ All the videos within the channel will be imported, and you will be able to see 
 
 ## Bulk Import from Json  
   
-Through JSON data upload, it is possible to import video sources from either local files on your computer or URLs of .m3u8 sources. Additionally, you can specify an image to be used as a thumbnail, which can be uploaded locally or fetched from a URL. It's important to note that the Thumbnail field is optional and can be left empty. The other mandatory fields include Id, Title, and Description. The Id field will be used as a key to check if the data is already present in our index. If it already exists the old data will be modified, otherwise a new one will be added to the index as new  
+Through JSON data upload, it is possible to import video sources from either local files on your computer or remote URLs sources. Additionally, you can specify an image to be used as a thumbnail, which can be uploaded locally or fetched from a URL. It's important to note that the Thumbnail field is optional and can be left empty. The other mandatory fields include Id, Title, and Description. The Id field will be used as a key to check if the data is already present in our index. If it already exists the old data will be modified, otherwise a new one will be added to the index as new  
 We will now provide sample jsons showing how to correctly fill in the required fields, and how it is possible to use both local and remote resources
 
 ```Json
