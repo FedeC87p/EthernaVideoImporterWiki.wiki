@@ -8,7 +8,7 @@ Download the Etherna Video Importer from [releases page](https://github.com/Ethe
 
 ## FFMpeg  
   
-The application requires FFMpeg. If you have an FFMpeg installation present on your system that will be used. Otherwise you can copy FFPMeg inside the "XXXXXXXXXXX" folder to use it during the import  
+The application requires FFMpeg. If you have an FFMpeg installation present on your system that will be used. Otherwise you can copy FFPMeg inside the <app_dir>/FFmpeg folder to use it during the import  
   
 ## General Options (optional):  
   
