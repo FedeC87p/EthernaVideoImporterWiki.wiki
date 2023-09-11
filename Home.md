@@ -10,9 +10,29 @@ Download the Etherna Video Importer from [releases page](https://github.com/Ethe
   
 The application requires FFMpeg. If you have an FFMpeg installation present on your system that will be used. Otherwise you can copy FFPMeg inside the "XXXXXXXXXXX" folder to use it during the import  
   
-## Import Flags  
+## General Options (optional):  
   
-TODO
+**-k, --api-key:** The API Key is the authentication key used for upload video in the index. If provided, it will bypass browser access.  
+  
+**-f, --ffmpeg-path:** Path to the FFmpeg folder. If not specified, it will be searched in <app_dir>/FFmpeg, and if not found there, it will be searched in the global installation. (It must be present in one of these paths; otherwise, the system will produce an error.).  
+  
+**-i, --ignore-update:** If the video being loaded is already present in the index, any modified fields will be updated. Otherwise, the video will be skipped as it is already present.  
+  
+**-a, --auto-purchase:** Automatically accept the purchase of all batches. Each uploaded video will be associated with a batch and will incur a cost based on its duration. The system will request purchase confirmation for each individual video if this option is not selected. The batch cost will be charged to the user associated with the API Key or the logged-in user from the browser.  
+  
+**-t, --ttl:** TTL (days) Postage Stamp (default: 365 days). This indicates the duration of the batch to be purchased, with longer durations incurring greater costs.  
+  
+**-o, --offer:** Offer video downloads to everyone. In this case, the cost of viewing the video will be charged to the owner of the video.  
+  
+**-p, --pin:** Pin videos.  
+  
+**--force:** Force upload videos if they have already been uploaded.  
+  
+**-m, --remove-missing:** Remove indexed videos generated with this tool but missing from the source.  
+  
+**--remove-unrecognized:** Remove indexed videos not generated with this tool.  
+  
+**-u, --unpin:** Attempt to unpin content that has been removed from the index.  
   
 ## Import Youtube Single Video  
   
